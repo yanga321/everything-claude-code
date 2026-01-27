@@ -80,6 +80,16 @@
       "command": "npx",
       "args": ["-y", "@modelcontextprotocol/server-filesystem", "/path/to/your/projects"],
       "description": "Filesystem operations (set your path)"
+    },
+    "irs-local": {
+      "command": "node",
+      "args": ["./skills/iterative-retrieval/server.js"],
+      "description": "IRS (Iterative Retrieval System) - local instance"
+    },
+    "irs-remote": {
+      "type": "http",
+      "url": "http://YOUR_IRS_HOST:3847",
+      "description": "IRS (Iterative Retrieval System) - remote instance"
     }
   },
   "_comments": {

@@ -1,0 +1,29 @@
+{
+  "name": "@everything-claude-code/irs-server",
+  "version": "1.0.0",
+  "description": "MCP server for Iterative Retrieval System (IRS) - progressive context refinement for multi-agent workflows",
+  "main": "server.js",
+  "bin": {
+    "irs-server": "./server.js"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "mcp",
+    "claude",
+    "iterative-retrieval",
+    "context",
+    "multi-agent"
+  ],
+  "author": "everything-claude-code",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/affaan-m/everything-claude-code"
+  }
+}
